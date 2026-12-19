@@ -1,0 +1,30 @@
+{
+  "MOGWO": {
+    "archive_size": {
+      "median": 80.0,
+      "iqr": 4.0
+    },
+    "hypervolume": {
+      "median": 0.6265566207341217,
+      "iqr": 0.012395294325367456
+    },
+    "feasible_fraction": {
+      "median": 0.45866666666666667,
+      "iqr": 0.021999999999999964
+    }
+  },
+  "MOPSO": {
+    "archive_size": {
+      "median": 78.0,
+      "iqr": 9.0
+    },
+    "hypervolume": {
+      "median": 0.5961914840960966,
+      "iqr": 0.01855567851018458
+    },
+    "feasible_fraction": {
+      "median": 0.38866666666666666,
+      "iqr": 0.013000000000000012
+    }
+  }
+}
