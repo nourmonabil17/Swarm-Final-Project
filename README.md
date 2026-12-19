@@ -5,10 +5,10 @@ Multi-objective optimization of **6 safety-monitoring units** at a crowded event
 
 | Role | Student | ID | Part |
 |---|---|---|---|
-| **R1** | Mourad Ahmed Abdelrahman Mohamed | 231010357 | Data generation and mathematical objectives |
+| **R1** | Mourad | 231010357 | Data generation and mathematical objectives |
 | **R2** | Maryam | 231010214 | MOPSO + Rastrigin sanity check |
 | **R3** | Moaz | 231012188 | Random Search, experiments, metrics, plots, final decision |
-| **R4** | Nour Eldeen Mohamed Nabil | 231010254 | MOGWO + constraints + archive validation |
+| **R4** | Nour | 231010254 | MOGWO + constraints + archive validation |
 
 ---
 
